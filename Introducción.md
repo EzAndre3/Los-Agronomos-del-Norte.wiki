@@ -51,6 +51,6 @@ En futuras versiones se planea incluir:
 
 
 👉 Para más detalles, revisa las siguientes secciones de la Wiki:
-[Guía del Usuario](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Guía-del-Usuario)
-[Guía Tecnica](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Guía-Técnica)
-[Roadmap](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Roadmap)
+* [Guía del Usuario](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Guía-del-Usuario)
+* [Guía Tecnica](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Guía-Técnica)
+* [Roadmap](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Roadmap)
