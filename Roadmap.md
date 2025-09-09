@@ -1,0 +1,2 @@
+- Funcionalidades en desarrollo (ej. integración con sensores IoT, reportes avanzados, dashboard web).  
+- Próximas versiones planeadas.  
