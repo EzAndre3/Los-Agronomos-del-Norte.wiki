@@ -1,11 +1,14 @@
-🌱 Introducción a AGROMO
+**🌱 Introducción a AGROMO**
 
 -AGROMO es una aplicación móvil para la toma y gestión de datos agrícolas en campo, diseñada especialmente para Android.
 Su objetivo es facilitar el registro, análisis y seguimiento de cultivos de manera sencilla, incluso en condiciones de conectividad limitada.
 Una de las características principales el el factor de tomar fotografías y con esta determinar alguna plaga o enfermedades que la planta tenga.
 
 
-🎯 Objetivo del proyecto
+***
+
+
+**🎯 Objetivo del proyecto**
 
 * Digitalizar el registro de información agrícola.
 * Reducir la dependencia del papel y mejorar la organización de datos.
@@ -14,7 +17,10 @@ Una de las características principales el el factor de tomar fotografías y con
 * Seguimiento y ayuda a agricultores con respecto a sus cultivos.
 
 
-📲 ¿Qué ofrece AGROMO?
+***
+
+
+**📲 ¿Qué ofrece AGROMO?**
 
 * Registro de cultivos con información personalizada.
 * Captura de datos en campo: humedad, fertilización, plagas, cosechas y mas.
@@ -22,14 +28,20 @@ Una de las características principales el el factor de tomar fotografías y con
 * Interfaz intuitiva, pensada para usarse directamente en campo.
 
 
-👥 Usuarios principales
+***
+
+
+**👥 Usuarios principales**
 
 Agricultores: para llevar un control de sus cultivos.
 Técnicos agrícolas: para registrar datos y generar reportes.
 Investigadores: para recolectar y analizar información de parcelas experimentales.
 
 
-🚀 Estado actual
+***
+
+
+**🚀 Estado actual**
 
 📌 Versión Alpha en desarrollo.
 Se está trabajando en las funciones principales:
@@ -39,7 +51,10 @@ Se está trabajando en las funciones principales:
 3. Registro de cultivos.
 
 
-🔮 Roadmap
+***
+
+
+**🔮 Roadmap**
 
 En futuras versiones se planea incluir:
 
@@ -49,8 +64,10 @@ En futuras versiones se planea incluir:
 * Fotografías de cultivos.
 
 
+***
 
-👉 Para más detalles, revisa las siguientes secciones de la Wiki:
+
+**👉 Para más detalles, revisa las siguientes secciones de la Wiki:**
 * [Guía del Usuario](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Guía-del-Usuario)
 * [Guía Tecnica](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Guía-Técnica)
 * [Roadmap](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Roadmap)
