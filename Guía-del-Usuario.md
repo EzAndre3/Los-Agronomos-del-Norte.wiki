@@ -1,0 +1,4 @@
+- Cómo instalar la app.  
+- Registro de usuario.  
+- Primeros pasos: añadir un cultivo.  
+- Ejemplos de llenado de datos.  
