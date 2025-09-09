@@ -1,0 +1,3 @@
+- Propósito de AGROMO.  
+- Beneficios para agricultores y técnicos.  
+- Casos de uso.  
