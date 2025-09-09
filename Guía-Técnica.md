@@ -1,0 +1,3 @@
+- Arquitectura de la app (ej. MVVM en Android, uso de SQLite o Firebase).  
+- Librerías/frameworks usados.  
+- Cómo compilar el proyecto en Android Studio.  
