@@ -2,7 +2,7 @@
 | ------------- | ------------------------------------ | --------------------------------------------------------------------------------------------------------------- | --------- | ----------- |
 | **Sprint 5**  | Registro de cultivos manual          | Permitir a los agricultores ingresar manualmente datos básicos de cultivo (tipo, variedad, fecha de siembra).   | Alta      | En progreso |
 |               | Captura offline y sincronización     | Garantizar que la app funcione sin internet y sincronice datos automáticamente cuando haya conexión.            | Alta      | En progreso |
-|               | Reportes básicos en PDF              | Generar reportes iniciales en formato PDF con la información capturada.                                         | Media     | En progreso |
+|               | Reportes básicos en PDF              | Generar reportes iniciales en formato con la información capturada.                                         | Media     | En progreso |
 |               | Validaciones de formularios          | Incluir validaciones básicas (campos obligatorios, rangos de valores válidos).                                  | Alta      | En progreso |
 | **Sprint 6**  | Inicio de sesión y autenticación     | Incorporar cuentas de usuario seguras con roles básicos.                                                        | Alta      | Pendiente   |
 |               | Creación de cuentas                  | Permitir a nuevos usuarios registrarse con correo electrónico y contraseña.                                     | Alta      | Pendiente   |
