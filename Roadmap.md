@@ -7,7 +7,7 @@
 | **Sprint 6**  | Inicio de sesión y autenticación     | Incorporar cuentas de usuario seguras con roles básicos.                                                        | Alta      | Pendiente   |
 |               | Creación de cuentas                  | Permitir a nuevos usuarios registrarse con correo electrónico y contraseña.                                     | Alta      | Pendiente   |
 |               | Alertas locales (umbrales manuales)  | Notificaciones dentro de la app cuando una variable exceda límites configurados por el usuario.                 | Media     | Pendiente   |
-|               | Reportes exportables a Excel         | Extender los reportes a formato Excel (XLSX) para análisis en PC.                                               | Media     | Planificado |
+|               | Reportes exportables a Excel         | Extender los reportes a formato para análisis.                                               | Media     | Planificado |
 | **Sprint 7**  | Integración inicial con sensores IoT | Captura automática de datos agroclimáticos (temperatura, humedad, pH).                                          | Alta      | Planificado |
 |               | Gestión de imágenes y ubicación      | Permitir tomar fotos y asociarlas con registros geolocalizados.                                                 | Alta      | Planificado |
 |               | Alertas IoT (en línea)               | Notificaciones push automáticas cuando un sensor reporte valores críticos.                                      | Alta      | Planificado |
