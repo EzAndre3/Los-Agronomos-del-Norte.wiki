@@ -18,3 +18,8 @@
 * 📌[Roadmap](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Roadmap)
 
    Funcionalidades planificadas y visión a futuro del proyecto.
+
+
+* 📝[Plan de Pruebas](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Plan-de-Pruebas)
+
+   Para asegurar que AGROMO cumpla con su objetivo de registrar y gestionar datos
