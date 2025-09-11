@@ -28,3 +28,7 @@
 * 👥[Contribuciones](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Plan-de-Pruebas)
 
    Para colaborar en este proyecto.
+
+*  ❓[FAQ](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/FAQ)
+
+   Preguntas Frecuentes (FAQ).
