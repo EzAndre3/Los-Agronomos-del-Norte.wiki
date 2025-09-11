@@ -23,3 +23,8 @@
 * 📝[Plan de Pruebas](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Plan-de-Pruebas)
 
    Para asegurar que AGROMO cumpla con su objetivo de registrar y gestionar datos
+
+
+* 👥[Contribuciones](https://github.com/EzAndre3/Los-Agronomos-del-Norte/wiki/Plan-de-Pruebas)
+
+   Para colaborar en este proyecto
