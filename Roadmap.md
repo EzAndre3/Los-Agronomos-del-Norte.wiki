@@ -23,5 +23,5 @@
 | **Sprint 10** | Optimización de rendimiento          | Asegurar carga fluida con más de 100 registros.                                                                 | Alta      | Planificado |
 |               | Pruebas de campo con usuarios        | Validación en ambientes agrícolas reales.                                                                       | Alta      | Planificado |
 |               | Documentación final y manuales       | Elaborar documentación técnica y manual de usuario.                                                             | Alta      | Planificado |
-|               | Preparación para despliegue          | Configuración final en la nube (AWS) y publicación en Play Store.                                               | Alta      | Planificado |
+|               | Preparación para despliegue          | Configuración final en la nube y posible publicación en Play Store.                                               | Alta      | Planificado |
 
