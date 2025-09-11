@@ -8,7 +8,7 @@ Para colaborar en este proyecto:
 
 4. Enviar un Pull Request a la rama main.
 
-Estándar de commits:
+**Estándar de commits:**
 
 feat: nueva funcionalidad.
 
