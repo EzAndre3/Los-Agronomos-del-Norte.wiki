@@ -28,6 +28,6 @@ Almacenamiento y consulta en modo offline.
 
 Sincronización de datos al reconectarse.
 
-Reportes exportables (PDF/Excel).
+Reportes exportables.
 
 Alertas (locales e IoT).
