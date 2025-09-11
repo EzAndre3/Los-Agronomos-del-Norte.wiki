@@ -4,6 +4,14 @@
 Su objetivo es facilitar el registro, análisis y seguimiento de cultivos de manera sencilla, incluso en condiciones de conectividad limitada.
 Una de las características principales el el factor de tomar fotografías y con esta determinar alguna plaga o enfermedades que la planta tenga.
 
+**Usuarios principales:**
+
+* Agricultores con poca experiencia tecnológica.
+
+* Técnicos agrícolas y organizaciones.
+
+* Instituciones que requieren reportes agroclimáticos.
+
 
 ***
 
