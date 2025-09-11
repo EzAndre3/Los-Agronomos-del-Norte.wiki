@@ -3,6 +3,18 @@
 Bienvenido a la Guía de Usuario de AGROMO, la aplicación móvil diseñada para facilitar la toma y gestión de datos agrícolas en campo.
 En esta sección encontrarás instrucciones para registrarte y comenzar a usar sus principales funcionalidades.
 
+La aplicación permite realizar las siguientes acciones:
+
+**Registro de cultivos:** ingresar manualmente datos de siembra, fertilidad y sanidad.
+
+**Captura offline:** almacenar datos sin internet y sincronizar cuando haya conexión.
+
+**Alertas y notificaciones:** recibir avisos automáticos ante condiciones climáticas adversas.
+
+**Reportes exportables:** generar reportes en PDF y Excel.
+
+**Fotos y ubicación:** añadir evidencia visual y geográfica de cada cultivo.
+
 ***
 
 👤 Registro de usuario
